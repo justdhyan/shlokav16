@@ -532,8 +532,6 @@ const AnimatedButton = ({ onPress, icon, text, style }: { onPress: () => void; i
   );
 };
 
-// Emotion-specific imagery - removed as not needed for grid layout
-
 export default function HomeScreen() {
   const [emotions, setEmotions] = useState<Emotion[]>([]);
   const [loading, setLoading] = useState(true);
