@@ -1033,77 +1033,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     fontFamily: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }),
   },
-  emotionCardWrapper: {
-    marginBottom: 20,
-    marginHorizontal: 8,
-    borderRadius: 24,
-    overflow: 'hidden',
-    boxShadow: '0px 6px 16px rgba(139, 115, 85, 0.3)',
-    elevation: 10,
-  },
-  emotionCardBackground: {
-    width: '100%',
-    minHeight: 170,
-  },
-  emotionCardImage: {
-    borderRadius: 24,
-  },
-  emotionCardGradient: {
-    flex: 1,
-    padding: 24,
-    borderRadius: 24,
-  },
-  emotionContent: {
-    flex: 1,
-    justifyContent: 'space-between',
-  },
-  emotionHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginBottom: 12,
-  },
-  emotionIconContainer: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
-    backgroundColor: '#D4AF37',
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginRight: 12,
-  },
-  emotionIndex: {
-    fontSize: 20,
-    fontWeight: 'bold',
-    color: '#FFFFFF',
-  },
-  emotionTextContainer: {
-    flex: 1,
-  },
-  emotionName: {
-    fontSize: 24,
-    fontWeight: 'bold',
-    color: '#5D4E37',
-    marginBottom: 2,
-  },
-  emotionSanskrit: {
-    fontSize: 16,
-    color: '#8B7355',
-    fontWeight: '500',
-  },
-  emotionDescription: {
-    fontSize: 16,
-    color: '#6B5D4F',
-    lineHeight: 24,
-    marginBottom: 8,
-  },
-  emotionArrow: {
-    alignSelf: 'flex-end',
-  },
-  arrowText: {
-    fontSize: 32,
-    color: '#8B7355',
-    fontWeight: 'bold',
-  },
+  // Legacy styles removed - using simplified 2-column grid layout
   footer: {
     paddingHorizontal: 24,
     paddingTop: 32,
