@@ -993,7 +993,11 @@ const styles = StyleSheet.create({
     fontStyle: 'italic',
   },
   emotionsContainer: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
     paddingHorizontal: 16,
+    justifyContent: 'space-between',
+    gap: 16,
   },
   emotionsGrid: {
     flexDirection: 'row',
