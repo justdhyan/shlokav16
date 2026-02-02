@@ -785,16 +785,17 @@ export default function HomeScreen() {
                 </Text>
               </View>
 
-              {/* Emotions Grid with Images */}
+              {/* Emotions Grid - 2 Column Layout */}
               <View style={styles.emotionsContainer}>
-                {emotions.map((emotion, index) => (
-                  <AnimatedEmotionCard
-                    key={emotion._id}
-                    emotion={emotion}
-                    index={index}
-                    onPress={() => handleEmotionPress(emotion._id)}
-                  />
-                ))}
+                <View style={styles.emotionsGrid}>
+                  {emotions.map((emotion, index) => (
+                    <AnimatedEmotionCard
+                      key={emotion._id}
+                      emotion={emotion}
+                      onPress={() => handleEmotionPress(emotion._id)}
+                    />
+                  ))}
+                </View>
               </View>
 
               {/* Footer with Divine Quote */}
