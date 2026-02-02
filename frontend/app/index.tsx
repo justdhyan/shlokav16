@@ -40,6 +40,241 @@ interface Emotion {
   icon: string;
 }
 
+// Icon Components - Line Art Style
+const FearIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Path 
+      d="M25 35 Q15 35 15 45 Q15 50 20 50 L30 50 Q30 50 32 52 L28 65 M40 35 Q30 35 30 45 Q30 50 35 50 L45 50 Q45 50 47 52 L43 65 M55 35 Q45 35 45 45 Q45 50 50 50 L60 50 Q60 50 62 52 L58 65" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Path 
+      d="M35 25 Q45 15 55 25" 
+      stroke={color} 
+      strokeWidth="3" 
+      strokeLinecap="round"
+      fill="none"
+    />
+  </Svg>
+);
+
+const AngerIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Path 
+      d="M50 70 Q35 60 30 45 Q28 35 35 30 Q40 27 45 32 Q48 35 50 40 Q52 35 55 32 Q60 27 65 30 Q72 35 70 45 Q65 60 50 70Z" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Path 
+      d="M50 40 L50 55 M45 45 L50 40 L55 45 M43 52 L50 55 L57 52" 
+      stroke={color} 
+      strokeWidth="2" 
+      strokeLinecap="round"
+    />
+  </Svg>
+);
+
+const GriefIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Circle cx="35" cy="40" r="3" fill={color} />
+    <Circle cx="65" cy="40" r="3" fill={color} />
+    <Path 
+      d="M35 45 Q35 50 40 55 M65 45 Q65 50 60 55" 
+      stroke={color} 
+      strokeWidth="2" 
+      strokeLinecap="round"
+    />
+    <Path 
+      d="M30 30 Q50 20 70 30" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      fill="none"
+    />
+  </Svg>
+);
+
+const ConfusionIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Path 
+      d="M30 30 Q40 25 50 35 Q60 45 70 40 Q75 37 75 45 Q75 55 65 60 Q55 65 50 55 Q45 45 35 50 Q25 55 25 45 Q25 35 30 30" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      fill="none"
+    />
+    <Path 
+      d="M40 45 Q50 40 60 45 M45 55 Q50 52 55 55" 
+      stroke={color} 
+      strokeWidth="2" 
+      strokeLinecap="round"
+    />
+  </Svg>
+);
+
+const DetachmentIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Path 
+      d="M50 25 Q45 35 40 45 Q38 50 40 55 Q42 58 45 58 Q50 58 55 55 Q60 52 60 45 Q58 35 55 28" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      fill="none"
+    />
+    <Path 
+      d="M40 55 Q35 58 30 65 M55 55 Q58 60 60 65 M47 58 L50 70" 
+      stroke={color} 
+      strokeWidth="2" 
+      strokeLinecap="round"
+    />
+  </Svg>
+);
+
+const JoyIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Circle 
+      cx="50" 
+      cy="50" 
+      r="25" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      fill="none"
+    />
+    <Path 
+      d="M38 47 L42 47 M58 47 L62 47" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+    />
+    <Path 
+      d="M38 57 Q50 65 62 57" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      fill="none"
+    />
+  </Svg>
+);
+
+const DoubtIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Path 
+      d="M45 30 Q50 25 55 30 Q58 35 58 40 Q58 45 50 48 L50 55" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      fill="none"
+    />
+    <Circle cx="50" cy="65" r="2.5" fill={color} />
+  </Svg>
+);
+
+const PrideIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Path 
+      d="M35 50 L45 30 L50 35 L55 30 L65 50 L60 50 L60 65 L40 65 L40 50 Z" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      fill="none"
+    />
+    <Circle cx="42" cy="35" r="3" stroke={color} strokeWidth="2" fill="none" />
+    <Circle cx="58" cy="35" r="3" stroke={color} strokeWidth="2" fill="none" />
+  </Svg>
+);
+
+const DesireIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Path 
+      d="M50 30 Q40 35 40 45 Q40 52 47 57 L50 60 L53 57 Q60 52 60 45 Q60 35 50 30" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      fill="none"
+    />
+    <Path 
+      d="M35 45 Q35 48 37 50 L40 52 M65 45 Q65 48 63 50 L60 52" 
+      stroke={color} 
+      strokeWidth="2" 
+      strokeLinecap="round"
+    />
+    <Path 
+      d="M50 60 L50 70 M45 67 L50 70 L55 67" 
+      stroke={color} 
+      strokeWidth="2" 
+      strokeLinecap="round"
+    />
+  </Svg>
+);
+
+const EnvyIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Path 
+      d="M35 45 L40 35 L45 45 M55 45 L60 35 L65 45" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      fill="none"
+    />
+    <Path 
+      d="M32 55 Q50 50 68 55" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      fill="none"
+    />
+  </Svg>
+);
+
+const DespairIcon = ({ size = 80, color = "#C9B896" }) => (
+  <Svg width={size} height={size} viewBox="0 0 100 100" fill="none">
+    <Circle 
+      cx="50" 
+      cy="50" 
+      r="20" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      fill="none"
+    />
+    <Path 
+      d="M38 47 L42 47 M58 47 L62 47" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+    />
+    <Path 
+      d="M38 58 Q50 52 62 58" 
+      stroke={color} 
+      strokeWidth="2.5" 
+      strokeLinecap="round"
+      fill="none"
+    />
+  </Svg>
+);
+
+// Icon mapping
+const emotionIconMap: { [key: string]: React.FC<{ size?: number; color?: string }> } = {
+  fear: FearIcon,
+  anger: AngerIcon,
+  grief: GriefIcon,
+  confusion: ConfusionIcon,
+  detachment: DetachmentIcon,
+  joy: JoyIcon,
+  doubt: DoubtIcon,
+  pride: PrideIcon,
+  desire: DesireIcon,
+  envy: EnvyIcon,
+  despair: DespairIcon,
+};
+
 // Enhanced Floating Blur Orb Component with Slow, Calming Animations
 const FloatingBlurOrb = ({ 
   size = 200, 
