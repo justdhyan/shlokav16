@@ -26,6 +26,7 @@ import Reanimated, {
   Easing,
   withDelay,
 } from 'react-native-reanimated';
+import Svg, { Path, Circle, G, Rect } from 'react-native-svg';
 
 const { width, height } = Dimensions.get('window');
 const isWeb = Platform.OS === 'web';
