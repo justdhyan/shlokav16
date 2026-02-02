@@ -458,10 +458,11 @@ const FloatingBlurOrb = ({
   );
 };
 
-// Animated Card Component
-const AnimatedEmotionCard = ({ emotion, index, onPress }: { emotion: Emotion; index: number; onPress: () => void }) => {
+// Animated Card Component - Minimal Grid Style
+const AnimatedEmotionCard = ({ emotion, onPress }: { emotion: Emotion; onPress: () => void }) => {
   const [scaleAnim] = useState(new Animated.Value(1));
-  const [fadeAnim] = useState(new Animated.Value(1)); // Start at 1 for immediate visibility
+  
+  const IconComponent = emotionIconMap[emotion._id] || JoyIcon;
 
   const handlePressIn = () => {
     Animated.spring(scaleAnim, {
@@ -480,38 +481,17 @@ const AnimatedEmotionCard = ({ emotion, index, onPress }: { emotion: Emotion; in
   };
 
   return (
-    <Animated.View style={[styles.emotionCardWrapper, { transform: [{ scale: scaleAnim }] }]}>
+    <Animated.View style={[styles.emotionCard, { transform: [{ scale: scaleAnim }] }]}>
       <Pressable
         onPress={onPress}
         onPressIn={handlePressIn}
         onPressOut={handlePressOut}
+        style={styles.emotionCardContent}
       >
-        <ImageBackground
-          source={{ uri: emotionImages[emotion._id as keyof typeof emotionImages] }}
-          style={styles.emotionCardBackground}
-          imageStyle={styles.emotionCardImage}
-        >
-          <LinearGradient
-            colors={['rgba(255, 255, 255, 0.88)', 'rgba(255, 255, 255, 0.96)']}
-            style={styles.emotionCardGradient}
-          >
-            <View style={styles.emotionContent}>
-              <View style={styles.emotionHeader}>
-                <View style={styles.emotionIconContainer}>
-                  <Text style={styles.emotionIndex}>{index + 1}</Text>
-                </View>
-                <View style={styles.emotionTextContainer}>
-                  <Text style={styles.emotionName}>{emotion.name_english}</Text>
-                  <Text style={styles.emotionSanskrit}>{emotion.name_sanskrit}</Text>
-                </View>
-              </View>
-              <Text style={styles.emotionDescription}>{emotion.description}</Text>
-              <View style={styles.emotionArrow}>
-                <Text style={styles.arrowText}>→</Text>
-              </View>
-            </View>
-          </LinearGradient>
-        </ImageBackground>
+        <View style={styles.iconContainer}>
+          <IconComponent size={70} color="#C9B896" />
+        </View>
+        <Text style={styles.emotionLabel}>{emotion.name_english}</Text>
       </Pressable>
     </Animated.View>
   );
