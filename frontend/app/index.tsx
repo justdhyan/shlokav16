@@ -997,6 +997,37 @@ const styles = StyleSheet.create({
   emotionsContainer: {
     paddingHorizontal: 16,
   },
+  emotionsGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+    gap: 12,
+  },
+  emotionCard: {
+    width: '48%',
+    backgroundColor: 'rgba(255, 255, 255, 0.95)',
+    borderRadius: 16,
+    padding: 16,
+    alignItems: 'center',
+    marginBottom: 12,
+    boxShadow: '0px 4px 12px rgba(139, 115, 85, 0.2)',
+    elevation: 8,
+    borderWidth: 1,
+    borderColor: 'rgba(212, 175, 55, 0.3)',
+  },
+  emotionCardContent: {
+    alignItems: 'center',
+    width: '100%',
+  },
+  iconContainer: {
+    marginBottom: 12,
+  },
+  emotionLabel: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#5D4E37',
+    textAlign: 'center',
+  },
   emotionCardWrapper: {
     marginBottom: 20,
     marginHorizontal: 8,
