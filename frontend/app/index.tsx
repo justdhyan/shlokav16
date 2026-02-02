@@ -786,7 +786,7 @@ export default function HomeScreen() {
               {/* Emotions Grid - 2 Column Layout */}
               <View style={styles.emotionsContainer}>
                 <View style={styles.emotionsGrid}>
-                  {emotions.map((emotion, index) => (
+                  {emotions.map((emotion) => (
                     <AnimatedEmotionCard
                       key={emotion._id}
                       emotion={emotion}
